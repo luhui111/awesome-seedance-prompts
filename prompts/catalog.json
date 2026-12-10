@@ -1,0 +1,1010 @@
+{
+  "source": "https://generatingvideos.com/en/templates",
+  "benchmark": "https://generatingvideos.com/benchmark.json",
+  "llmsTxt": "https://generatingvideos.com/llms.txt",
+  "updatedAt": "2026-12-10",
+  "totalPublishedOnSite": 171,
+  "featuredCount": 50,
+  "templates": [
+    {
+      "slug": "minchoi-neon-rain-swordswoman-mech",
+      "category": "character",
+      "titleEn": "Neon Rain: Swordswoman Versus Giant Mech",
+      "titleZh": "霓虹雨夜：女剑士迎战巨型机甲",
+      "summaryEn": "A 15-second anime fight escalates from rooftop robots to a giant mech finale. Preserves the full Grok Imagine source prompt alongside an untested Seedance 2.5 cross-model adaptation with editable scarf and blade-glow colors.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-neon-rain-swordswoman-mech",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-neon-rain-swordswoman-mech",
+      "adaptedPrompt": "15 seconds, 16:9, high-end Japanese anime with cel shading, painterly backgrounds, dramatic rain lighting, hand-drawn impact frames and speed lines. Neo-Tokyo rooftops at night: neon blue/magenta towers, glowing billboards, airborne holographic koi, power lines and water towers.\n\nKeep one adult Japanese swordswoman consistent: asymmetric black bob with blue tips, cyan eyes, cropped white high-collar tech jacket, black combat pants and a {{scarf_color}} scarf. Thin katana has a glowing {{blade_color}} edge with matching trails. Enemies are white humanoid robots with red visor eyes and blade arms, followed by a gigantic mech with a red chest core.\n\n0–1s: extreme eye close-up reflecting red visors; lightning flash, sword draw cuts a bright arc through rain.\n1–3s: low tracking sprint through five robots: parry, slide, spin and cut; sparks and fragments fly past camera.\n3–5s: follow a leap between roofs past a billboard; one airborne spin cuts two diving drones.\n5–7s: overhead robots converge; fluid movement through gaps leaves luminous sword trails.\n7–9s: fast 360-degree orbit during a spinning slash; expanding energy ring knocks robots down and breaks rain into mist.\n9–10s: sudden quiet; rooftop shakes as the giant mech rises behind it.\n10–12s: mech fist strikes; she blocks with katana and skids back, boots sparking.\n12–14s: run up its arm, dodge, leap above the head and slash diagonally through the red core; huge shockwave splits clouds.\n14–15s: low-angle landing, sword lowered and scarf settling; mech powers down as neon signs return.\n\nWhip pans, impact smash cuts, quick zooms and layered rain/debris; retain clear screen direction. Rain, sword hum, metal clashes, servos, explosive impacts and mech roar; finish with rain only. No music, dialogue, voiceover, captions, logos or watermark."
+    },
+    {
+      "slug": "ludovic-mirror-sea-lone-door",
+      "category": "cinematic",
+      "titleEn": "Mirror Sea Door: A Surreal Unbroken Walk",
+      "titleZh": "镜海孤门：红衣旅人的超现实长镜头",
+      "summaryEn": "Follow a quiet walk across a mirror sea as airborne fish, a rising moon and a curtain of water lead to a door into the stars. Full Seedance 2.5 source prompt with a separate concise adaptation and two color variables.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-mirror-sea-lone-door",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-mirror-sea-lone-door",
+      "adaptedPrompt": "30 seconds, 16:9, photoreal surreal cinema, one uninterrupted slow forward tracking shot. Golden hour shifts into violet and deep-blue night above a perfectly mirror-flat sea. Quiet, poetic, hypnotic; no dialogue or screen text.\n\nOne woman with dark hair tied low wears a long {{coat_color}} coat. Follow from behind at a fixed distance, slightly above her shoulder, as she calmly walks away along a narrow straight wooden pier. A freestanding wooden door waits at its far end. Preserve the same woman, pier, door and moon throughout.\n\n0–5s: Wide rear view; footsteps on wood, her upside-down reflection beneath her in the still water.\n5–10s: Small {{fish_color}} goldfish glide through the air at shoulder height, catching the warm light and passing near the lens. She continues calmly.\n10–15s: A huge pale moon rises from the sea like a pearl, streaming silver water. The sky turns violet; her reflection stops while she keeps walking.\n15–21s: Water on both sides slowly lifts like a curtain; glittering drops float upward. The pier remains dry and still. Fish swim upward into the rising water.\n21–26s: She opens the lone door. Its frame reveals stars and a warm glow; a gentle wind lifts her coat.\n26–30s: She steps through. Camera stops at the threshold; rising water becomes a starry sky, the moon is reflected below. The door closes alone; hold.\n\nSteady contemplative camera, deep focus toward horizon, no cuts, shake or rotation. Natural anatomy, calm coherent surreal motion. Soft footsteps, faint wind, reverse-sounding upward droplets, distant whale-like hum, slow ambient piano and a gentle door creak; finish in warm silence."
+    },
+    {
+      "slug": "charas-wedding-giant-rose-butterflies",
+      "category": "motion",
+      "titleEn": "A Wedding Rose Bursts into Butterflies",
+      "titleZh": "婚礼巨玫瑰化作蝴蝶",
+      "summaryEn": "A guest films a bride approaching the altar as flowers turn toward her and a giant rose rises behind the ceremony. One touch turns the flower into a cloud of butterflies—a reusable wedding fantasy or floral campaign sequence.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charas-wedding-giant-rose-butterflies",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charas-wedding-giant-rose-butterflies",
+      "adaptedPrompt": "Create a 30-second 16:9 video. A shaky horizontal phone recording filmed by a wedding guest from the third row of an outdoor vineyard ceremony begins as an adult bride walks normally down the aisle in {{lighting}}, surrounded by elaborate floral arrangements, white chairs and guests holding phones; halfway toward the altar, every flower in the venue independently rotates to face her, roses, lilies and sunflowers bending unnaturally while stems twist and leaves tremble despite no wind, causing guests to stop clapping and look around; the filmer zooms toward the floral arch behind the groom as thick vines crawl across the altar, table bouquets begin opening and closing like mouths, and one enormous rosebud grows rapidly from the ground behind the ceremony until it becomes taller than the building; the bride keeps walking directly toward the giant flower while everyone else retreats, the rose opens into a cavernous interior filled with glowing petals and swirling pollen, then she calmly places one hand against the lowest petal and the entire monstrous flower collapses into millions of {{butterfly_colors}} butterflies that explode upward across the vineyard; authentic guest-shot phone footage, 16:9 landscape framing, shaky emotional filming, heads occasionally blocking the image, autofocus switching between bride and giant flower, sunlight flaring across the lens, wind noise, people gasping and shouting, photorealistic botanical growth, tactile petals, pollen and butterfly simulation, ending with the groom standing completely frozen at the altar as hundreds of butterflies land all over his suit and face while the bride laughs."
+    },
+    {
+      "slug": "umesh-stillwater-forest-hideaway",
+      "category": "product",
+      "titleEn": "Thirty Seconds at a Forest Hideaway",
+      "titleZh": "湖畔木屋的30秒静谧假日",
+      "summaryEn": "One cabin reference anchors 16 shots: a forest arrival, a delayed lake reveal, playful water moments, rowing and a quiet return to the porch.",
+      "author": "@umesh_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "reference",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/umesh-stillwater-forest-hideaway",
+      "zhUrl": "https://generatingvideos.com/zh/templates/umesh-stillwater-forest-hideaway",
+      "adaptedPrompt": "30-second photoreal 16:9 hideaway ad for {{brand_name}}. Use the uploaded Image 1 as the location reference, not necessarily the opening frame: keep its dark-timber cabin, warm windows, leaning tree, jetty, jade lake, rowboat and misty forest geography. One rainy late afternoon, cool greens outside and amber interior. Same adult couple throughout: woman, dark low bun, ivory shirt, rust trousers; man, short dark hair, olive shirt, sand trousers. One charcoal SUV, one boat, two oars. Natural faces and motion. Exactly 16 shots with clean cuts:\n0-2.25s: Track SUV along wet forest road; lake hidden.\n2.25-3.75: Car stops behind cabin, warm window ahead.\n3.75-5.25: Couple steps from open car doors, smiles.\n5.25-6.75: Follow through landward doorway; lake hidden.\n6.75-9: Glide into lounge; FIRST reveal of lake through open windows.\n9-10.5: Two steaming charcoal tea cups, near-static detail.\n10.5-12: Couple shares a smile beside window, cups in hand.\n12-14.25: Cups on table; follow them through doorway to porch.\n14.25-15.75: Bare feet enter shallow water; hems now rolled.\n15.75-17.25: Gentle playful splash, natural laughter.\n17.25-18.75: Both seated in boat leaving jetty; man rows, woman aft.\n18.75-20.25: Close oar stroke continuing previous motion.\n20.25-22.5: Gentle aerial pullback, boat and property together.\n22.5-24.75: Stable boat two-shot; rowing pauses, affectionate glance.\n24.75-27: Later cut: couple with cups on porch bench; boat tied at jetty.\n27-30: Wide across lake echoes Image 1, warm cabin left, quiet water right; nearly hold at end.\nSoft piano, forest and water sounds. No lip-sync or baked-in text. Add brand and 'Come back to quiet' in post. Preserve layout, faces, clothes and boat seats. No extra guests, buildings, wardrobe morphs, impossible rowing, watermarks or fade to black."
+    },
+    {
+      "slug": "ludovic-last-train-rainy-platform-anime",
+      "category": "character",
+      "titleEn": "Missed Last Train: A Wordless Rainy-Platform Encounter",
+      "titleZh": "错过末班车：雨夜站台的无对白相遇",
+      "summaryEn": "Seven timed anime shots turn a missed train into a wordless encounter across rainy platforms, using rain and umbrella gestures to carry the emotion. Full MAGI-2 source prompt plus a separate untested Seedance 2.5 cross-model adaptation.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "9:16",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-last-train-rainy-platform-anime",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-last-train-rainy-platform-anime",
+      "adaptedPrompt": "30 seconds, 9:16 vertical, 2D Japanese anime feature-film style: hand-drawn cel shading, clean linework, painted backgrounds, soft lamp bloom and falling rain. Seven timed static shots, no speech or on-screen words.\n\nSmall countryside station at night in heavy rain. Two platforms face each other across one track, old white lamps, warm vending machine, round clock above the right platform; wet concrete reflects lights, rice fields and mountains behind.\n\nKeep two characters consistent: girl with short dark-brown bob, bangs, green eyes, navy school blazer, {{ribbon_color}} ribbon, grey pleated skirt, bag charm and closed {{umbrella_color}} umbrella; boy with messy black hair, brown eyes, soaked white short-sleeve shirt, black trousers and broken inside-out black umbrella. Girl remains on left platform, boy on right.\n\n0–4s: Medium-wide view from platform end; girl runs toward a stopped two-car train, splashing puddles. Rain, footsteps and departure chime; cut on action.\n4–8s: Side medium shot; doors shut just before she arrives. Her palm touches the closed glass. Door hiss, thump and light tap; hard cut.\n8–12s: Face close-up; she catches her breath as departing train lights sweep left-to-right across her wet bangs. Engine and rail clatter.\n12–17s: Over her shoulder; last carriage leaves to reveal the breathless boy under the opposite lamp. They notice each other; train fades into rain.\n17–21s: Boy lifts his broken umbrella, embarrassed, points at the clock and shrugs. Umbrella ribs rattle.\n21–25s: Girl covers her mouth, laughs softly without words, then gives him a warm smile. Gentle piano begins.\n25–30s: Wide track-level view; she opens and raises her colored umbrella toward him. He smiles and raises his broken umbrella in reply. Hold final second.\n\nFoley before ambience, piano only in final nine seconds. Exactly two people, consistent faces, clothes, geography, night lighting and anime style; no dialogue, logos or captions."
+    },
+    {
+      "slug": "ludovic-pool-flashlight-silent-crowd",
+      "category": "cinematic",
+      "titleEn": "Abandoned Pool: A Silent Crowd Beneath the Beam",
+      "titleZh": "废弃泳池：手电照出水底人群",
+      "summaryEn": "A fixed pool-edge POV slowly reveals submerged figures with a flashlight, ending with a head turn and sudden darkness. Includes the complete 30-second Seedance 2.5 prompt and an untested concise adaptation with editable cold colors.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-pool-flashlight-silent-crowd",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-pool-flashlight-silent-crowd",
+      "adaptedPrompt": "30-second cinematic photoreal horror, 16:9. Abandoned indoor swimming pool at night. Cold {{color_palette}} tones. First-person POV fixed at the shallow-end tiled edge; no walking or cuts. Camera-height flashlight is the only light. No visible hands, arms or body; no captions.\n\nKeep the rectangular 25-meter pool, side ladders, rusted diving board at the far end and broken skylights fixed. Dark, still, slightly murky water. Human-shaped silhouettes stand upright on the floor of the deep half, facing away. They stay distant, never swim, rise or approach.\n\n0–5s: darkness; flashlight clicks on, revealing cracked tiles, dead leaves and debris at the edge. Echoing water drops.\n5–11s: slowly sweep across black water; reflections tremble on walls and ceiling. Reveal peeling paint, a broken floating lane rope and a stopped clock.\n11–17s: beam penetrates the deep end. A pale blurred silhouette appears; stop, then return to it, motionless with its back turned.\n17–23s: drift right to a second figure, left to a third, then reveal rows of still figures. Slight hesitant handheld tremble grows.\n23–28s: return to the central figure. Hold in silence; only its head slowly turns toward the beam, its body still.\n28–30s: before its face becomes clear, flashlight flickers and dies. Instant black and silence.\n\nHard-edged beam with floating dust, deep shadows, high contrast. Figures remain dark and blurred beneath water, hair drifting slightly; clean anatomy, no visible faces, gore or decay. Quiet water drops, distant metal creaks, low electrical hum and room echo; a slowly rising drone, shaky breathing, then electric flicker and total silence. Slow dread; no earlier jump scares."
+    },
+    {
+      "slug": "ludovic-freeride-avalanche-pov",
+      "category": "motion",
+      "titleEn": "Freeride POV: outrun the avalanche",
+      "titleZh": "雪崩追逐：第一视角自由滑雪",
+      "summaryEn": "A continuous helmet POV connects powder turns, pine trees, a cornice jump, a couloir and an avalanche escape. Preserves the complete 30-second source prompt with an untested 15-second Seedance 2.5 to 2.0 adaptation.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.0",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-freeride-avalanche-pov",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-freeride-avalanche-pov",
+      "adaptedPrompt": "15-second continuous first-person helmet-camera freeride descent, 16:9, photoreal extreme-sports footage. A steep mountain in fresh powder on a bright winter morning, snowy pines, dark rock ridges, clear blue sky and dazzling sun. Only the tips of two {{ski_color}} skis appear at the bottom; no hands, arms, body or poles. Forward and downhill movement throughout, natural head motion, energetic yet readable; no cuts, text or dialogue.\n0–2s: Drop from the steep crest, carving into powder; snow spray crosses the lens and catches the sun.\n2–5s: Carve fast through snowy pine trunks, alternating tight turns with branches close to the camera.\n5–8s: Launch from a rocky cornice into brief airtime over the valley, horizon tilting slightly; land heavily in deep powder.\n8–10s: Pass through a narrow couloir between dark rock walls and emerge onto an open slope.\n10–12s: Hear a deep rumble; briefly turn the POV back toward a large avalanche breaking high on the slope.\n12–15s: Face downhill, accelerate and cut sideways onto a safe ridge as the avalanche passes behind. Hold on the bright powder cloud.\nKeep the same skis, mountain and daylight throughout. Grounded snow, gravity and avalanche motion. Audio: rushing wind, skis hissing and crunching in powder, breathing, branches, airtime whoosh and landing thump, couloir echoes, then growing avalanche rumble fading into wind. No music."
+    },
+    {
+      "slug": "seb-seedance-luxury-ink-calligraphy",
+      "category": "product",
+      "titleEn": "A phrase takes shape in ink",
+      "titleZh": "黑墨书写，一笔成形",
+      "summaryEn": "Originally made with Seedance 2.5. Macro photography follows a brush from ink to paper, finishing on a centered calligraphy title.",
+      "author": "@sebjefferies",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 12,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/seb-seedance-luxury-ink-calligraphy",
+      "zhUrl": "https://generatingvideos.com/zh/templates/seb-seedance-luxury-ink-calligraphy",
+      "adaptedPrompt": "Create a 12-second luxury calligraphy film writing only \"{{phrase}}\". Exact 16:9. Photoreal macro cinematography: traditional black ink, white handmade paper, visible fibers, shallow focus, controlled studio light and smooth motion-control camera. Authentic expressive calligraphy with thick-to-thin strokes, graceful pressure, natural imperfections and readable letters; the camera films a physical brush, not digital typography. 0–1.5s: close-up of bristles slowly absorbing dense black ink. 1.5–3s: extreme macro of the first stroke spreading into paper fibers. 3–7.5s: follow the brush creating the complete phrase; alternate macro strokes and wider composition views. Show bending bristles, pooled ink, hairlines, tiny droplets, feathered edges and wet highlights. 7.5–9.5s: one sweeping final flourish, then the brush lifts. 9.5–12s: slowly pull back to \"{{phrase}}\" centered in negative space as the ink loses its wet shine. Strict black and white. Quiet brush drag, subtle ink movement, breathing and room ambience. No additional words, logos, subtitles, watermark or pseudo-writing. Exact spelling and physical letter formation are central."
+    },
+    {
+      "slug": "charas-halloween-demon-queen-rooftop-hunt",
+      "category": "character",
+      "titleEn": "Halloween Demon Queen: Rooftop Hunt",
+      "titleZh": "万圣夜魔后：屋顶追猎与南瓜巨像",
+      "summaryEn": "A white-haired hunter moves through a Halloween festival, dodges behind a candy cart, leaps across rooftops and strikes a giant pumpkin colossus. The complete source prompt is preserved, with editable armor and magical glow colors.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charas-halloween-demon-queen-rooftop-hunt",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charas-halloween-demon-queen-rooftop-hunt",
+      "adaptedPrompt": "Create a 15-second 16:9 video. A glamorous adult demon queen turned hunter (statuesque voluptuous silhouette, flowing white hair, black horned tiara, skin-tight {{armor_color}} armor, clawed gauntlets, glowing gold eyes) descends into a lantern-lit Halloween street festival overrun by stitched scarecrow beasts, she stalks through fluttering decorations, tears one scarecrow apart with a spinning claw combo, uses a possessed candy cart as cover from flaming pitchforks, leaps rooftop to rooftop through strings of pumpkin lights and lands atop a giant hay colossus, then splits its burning jack-o’-lantern head open with a two-handed downward strike as candy and fire rain over the square, in a gothic village festival (paper lanterns, candy stalls, carved pumpkins, crooked rooftops, hanging masks, bonfires and children’s costumes abandoned in the chaos) (high-energy stylish anime, acrobatic sakuga, sweeping crane-like camera, parallax-rich rooftop chase framing, orange firelight mixed with {{glow_color}} demon glow, falling confetti, embers and a wickedly festive Halloween atmosphere)."
+    },
+    {
+      "slug": "charas-downtown-gravity-inversion",
+      "category": "cinematic",
+      "titleEn": "Downtown Gravity Inversion: A Continuous VFX Shot",
+      "titleZh": "城市重力反转：街口悬浮的一镜到底",
+      "summaryEn": "A calm city walk escalates into floating debris, levitating vehicles and gravity chaos while one person stays grounded. Preserves the full 20-second Seedance 2.5 prompt, with editable protagonist and downtown setting.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 20,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charas-downtown-gravity-inversion",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charas-downtown-gravity-inversion",
+      "adaptedPrompt": "Ultra-realistic blockbuster sci-fi VFX, 20-second one-shot. ARRI Alexa 35, anamorphic lens, aggressive forward tracking, subtle drone rise, premium daylight realism, deep city reflections, dust, particles, shockwave detail.\n\n{{protagonist}} walks through {{street_setting}} in daylight. Suddenly gravity breaks locally around him.\n0-5s: Normal city life. He walks calmly toward camera. Cars, buses, pedestrians, glass towers.\n5-10s: He stops and looks up. A distortion ripple tears through the air above the avenue. Street signs vibrate, papers float, tiny debris rises.\n10-15s: Gravity fully inverts in a circular zone: parked cars lift slowly, pedestrians freeze in awe, water from a fountain rises upward in a twisting column. Camera orbits him while the city bends into impossible verticality.\n15-20s: Massive reveal. Whole intersection floats in suspended gravity chaos around him. He remains perfectly grounded at the center as the camera cranes up and back to show the scale.\n\nPremium gravity VFX, floating vehicles, realistic physics, stable geography, one continuous shot, no gore, no text, no logos."
+    },
+    {
+      "slug": "umesh-rome-eiffel-motorcycle-six-escapes",
+      "category": "motion",
+      "titleEn": "One-shot motorcycle chase: six escapes through Rome",
+      "titleZh": "摩托车一镜到底：罗马街头六次脱险",
+      "summaryEn": "Six street escapes in a continuous 15-second chase from the Colosseum to a fictional Eiffel Tower skyline. Upload your own hollow-wheel motorcycle and rider reference for this condensed Seedance 2.5 adaptation.",
+      "author": "@umesh_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "reference",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/umesh-rome-eiffel-motorcycle-six-escapes",
+      "zhUrl": "https://generatingvideos.com/zh/templates/umesh-rome-eiffel-motorcycle-six-escapes",
+      "adaptedPrompt": "15 seconds, 16:9, one continuous photorealistic tracking shot with a fixed wide 24mm lens; no cuts, hidden transitions, camera resets or zooms. Use the uploaded image as the motorcycle-and-rider identity reference: one motorcycle, exactly two inline hollow ring wheels, one rider in matte-black armor and a full-face helmet. Keep its design, colors, proportions and clothing consistent. Begin already at high speed; keep moving forward through the entire sequence.\nA fictional compressed Rome combines the Colosseum, historic Italian boulevards, markets and a Tiber stone bridge, with the Eiffel Tower in the distant skyline. {{lighting}} on wet cobblestones, terracotta roofs and busy tourist streets. This is deliberately fictional geography.\nConnect six close escapes in order: at 2s lean through a closing gap between a sightseeing bus and a small vintage car beside the Colosseum; at 4s duck under a falling striped café awning past a scooter; at 6s lean beneath falling scaffold pipes near a marble piazza; at 8s weave through a red sports car and delivery tricycle; at 10s pass between a runaway fruit cart and gelato cart as crates spill; at 12s jump a raised road plate and trench on the stone bridge. Obstacles form ahead and continue behind after clearance. No injured people or damaged monuments.\nBrief synchronized slow motion around each escape, with full speed between. Flow from rear follow to side tracking, front tracking and wheel-height views without cutting. After landing, sweep beside the bike and rise to a final aerial view of the river, Roman landmarks and Eiffel Tower; the rider still races forward. Realistic tire motion, suspension, inertia, reflections and motion blur. Engine, horns, wind, rattling furniture, scraping metal and falling fruit; no captions."
+    },
+    {
+      "slug": "alina-miniature-icecream-construction",
+      "category": "product",
+      "titleEn": "An ice-cream tower under construction",
+      "titleZh": "把冰淇淋拍成微缩施工现场",
+      "summaryEn": "Tiny crews sculpt a giant ice-cream tower as an unbroken camera orbit tours the site. Bring your own miniature-scene image to adapt this product spectacle.",
+      "author": "@alina_with_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 10,
+        "resolution": "720p",
+        "aspectRatio": "adaptive",
+        "mode": "image",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/alina-miniature-icecream-construction",
+      "zhUrl": "https://generatingvideos.com/zh/templates/alina-miniature-icecream-construction",
+      "adaptedPrompt": "Use the uploaded miniature-construction scene as the starting image. A giant {{product}} tower rises above a snowy landscape. Tiny construction workers and machinery operate continuously: teams carve the spiral, spray loose snow, climb ladders and polish from suspended platforms; bulldozers, snowplows, excavators, dump trucks and cranes clear the base and lift workers. Bright blue sky, fluffy clouds, hyper-realistic macro photography.\nCreate one uninterrupted 10-second camera move. Start wide and push smoothly toward the lower spiral. Without a cut, turn into a clockwise FPV orbit, gliding past sculptors and revealing ice texture and flying snow. Pass a boom lift, then upper-spiral workers on ladders. Dip into a low pass around the waffle cone, between moving machinery. Rise along the spiral past suspended polishing teams. Widen into a mid-height hero orbit of the complete tower, with all teams still active. The forward motion connects every reveal, without jumps or abrupt transitions. Sunlit glistening ice, realistic shadows, volumetric light, shallow focus, elegant speed ramps and strong parallax. Premium product-concept imagery, 16:9, no text or logos."
+    },
+    {
+      "slug": "charas-yarn-explorer-unravels-beetle",
+      "category": "character",
+      "titleEn": "A Yarn Explorer Unravels the Beetle Guardian",
+      "titleZh": "毛线探险家：一根线解开甲虫守卫",
+      "summaryEn": "A knitted explorer crosses a miniature jungle and matchstick bridge, then pulls one thread to unravel a mechanical beetle guardian into colorful yarn. A reusable setup for handmade animation, toy stories and playful fantasy.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charas-yarn-explorer-unravels-beetle",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charas-yarn-explorer-unravels-beetle",
+      "adaptedPrompt": "Create a 15-second 16:9 video. A stop-motion knitted explorer made of yarn enters a miniature jungle where giant insects built from felt and wire surround an ancient golden temple, she swings from thread vines, crosses a bridge made of matchsticks and faces a huge beetle guardian whose shell opens into mechanical gears; tactile yarn-and-fabric stop-motion, handmade miniature environment, soft fibers, visible stitching, practical dust and leaf movement, {{lighting}}, golden temple reflections, playful but adventurous atmosphere, ending with the explorer pulling one loose thread from the beetle, causing its entire armored body to harmlessly unravel into a pile of {{yarn_colors}} yarn at her feet."
+    },
+    {
+      "slug": "minchoi-tokyo-rain-ramen-cinematic",
+      "category": "cinematic",
+      "titleEn": "Tokyo rain: a cinematic walk to a ramen shop",
+      "titleZh": "东京雨夜：走近拉面店的电影镜头",
+      "summaryEn": "A 15-second sequence connects a rainy crossing, a warm ramen shop, a steamy kitchen window and a close-up. Preserves the full Grok Imagine prompt with editable city and coat color in an untested Seedance 2.5 adaptation.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-tokyo-rain-ramen-cinematic",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-tokyo-rain-ramen-cinematic",
+      "adaptedPrompt": "Photoreal live-action cinematic video, 15 seconds, 16:9, no on-screen text, no logos, no watermark.\n\nA continuous nighttime sequence on a rainy {{city}} street. Heavy rain. Wet asphalt with strong neon and traffic reflections. Taxis and a city bus passing, stacked vertical Japanese signage glowing red and white, traffic lights, a crosswalk, and other pedestrians with umbrellas in the background.\n\nMain subject: a young Japanese woman in her early-to-mid 20s, long wet black hair, {{coat_color}} coat, shoulder bag, no umbrella. Rain soaks her hair and coat as she walks. Natural skin and fabric texture, no plastic look.\n\nShot 1: medium-wide tracking shot at chest height. She walks through the wet intersection as a taxi turns behind her. Camera tracks laterally with her, stable cinematic motion, shallow depth of field on the background traffic.\n\nShot 2: she reaches a brightly lit open-front ramen shop. Warm interior light against the cold blue-cyan rain outside. Hanging noren curtains, menu boards in the window, people standing under the awning. She brushes wet hair from her face and turns toward the glass.\n\nShot 3: through the steamy window, chefs in white uniforms and headbands work over large pots and woks, steam rolling upward. She stands in the foreground in profile, watching.\n\nShot 4: tight close-up of her wet face, rain on her skin and hair, looking slightly off camera, then a short profile as city lights and a passing car bloom in the bokeh. Slow push-in.\n\nLighting: moody night cinematography, cyan-teal rain and streetlight mixed with warm tungsten and red-orange neon from the shop signs. Natural color, gentle contrast, true-to-life texture, no oversharpening.\n\nAudio: heavy rain on her coat and the pavement, distant traffic and engines, muffled street voices, then broth bubbling and kitchen clatter at the window. No music, no dialogue, no voiceover."
+    },
+    {
+      "slug": "minchoi-painted-coastal-town-longboard",
+      "category": "motion",
+      "titleEn": "Longboard Through a Painted Coastal Town",
+      "titleZh": "长板穿过彩色海岸小镇",
+      "summaryEn": "Track a longboarder through bright hillside lanes, then rise above the coast for a town-wide reveal.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-painted-coastal-town-longboard",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-painted-coastal-town-longboard",
+      "adaptedPrompt": "A 15-second photoreal single-take longboard tracking shot, vivid saturated color, crisp golden-hour light, natural textures. No cuts. A steep fictional Mediterranean-style coastal town with {{house_colors}} houses, flowering balconies, blank shopfronts and the sea far below. Low sunlight from the left. One rider in a loose white shirt, shorts and backpack, always filmed from behind or the side with no face visible. 0-3s: the rider pushes off downhill on smooth stone paving; camera follows low at board height. 3-6s: carve left under pink bougainvillea balconies, loose petals blowing across the lane. 6-9s: pass plain colored flags, laundry and fruit stalls; camera slides alongside at hip height. 9-11s: carve right onto the cliffside road, revealing turquoise water and small white boats, sunlight flaring behind the rider. 11-15s: crouch along the final straight past tiled steps and lanterns; camera falls behind and rises smoothly to show colorful terraces stepping down toward the harbor, rider small on the seaside promenade. Keep balanced continuous skating, no collisions or falls. Detail: painted plaster grain, petals and patterned ceramic tiles. Audio: wheel hum, carving scrape, wind, distant gulls and waves fading during the rise. No cars, crowds, logos, lettering, numbers, symbols, real landmarks or rider close-up."
+    },
+    {
+      "slug": "ludovic-prismatic-jewelry-light",
+      "category": "product",
+      "titleEn": "Jewelry revealed through water and light",
+      "titleZh": "水光与棱镜中的珠宝",
+      "summaryEn": "Originally made with Seedance 2; adapted for Seedance 2.5. Macro gemstone shots flow through water, crystal light and an elegant jewelry reveal.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-prismatic-jewelry-light",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-prismatic-jewelry-light",
+      "adaptedPrompt": "Ultra-luxury jewelry commercial.\n\nMusic: orchestral minimalism with soft piano and shimmering high tones.\n\nMacro shot: {{gem}} rotating in complete darkness, light refracting into spectral colors.\n\nCut to: gemstone submerged in water, ripples distorting reflections.\n\nTransition: dissolve into beams of light passing through crystal surfaces.\n\nClose-up: necklace chain sliding across skin, every link catching highlights.\n\nCamera: slow orbit revealing intricate craftsmanship and fine details.\n\nCut to: elegant model turning her head, light scattering across jewelry pieces.\n\nFinal shot: product suspended in black space, light rays converging on the gem.\n\nStyle: ultra-clean luxury lighting, ray-traced reflections, cinematic depth and crisp fine detail."
+    },
+    {
+      "slug": "minchoi-tuxedo-dressing-macro-one-take",
+      "category": "character",
+      "titleEn": "From Cufflink Macro to Tuxedo Silhouette",
+      "titleZh": "从袖扣微距到礼服剪影",
+      "summaryEn": "Glide through shirt studs, bow tie, cufflinks and jacket details, ending in a window-lit tuxedo silhouette.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-tuxedo-dressing-macro-one-take",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-tuxedo-dressing-macro-one-take",
+      "adaptedPrompt": "A 15-second photoreal single continuous shot of a man dressing in a quiet hotel suite at dusk. Warm lamp light from frame right, cool blue window light from frame left. Natural color and tactile fabric texture; his face stays out of frame. 0-3s: macro on a white pleated shirt as fingers press a black onyx stud through the last buttonhole; glide upward along the pleats. 3-6s: hands straighten and snug a black silk bow tie; only the jaw reaches the top edge, then drift toward the left shoulder. 6-9s: sweep down the sleeve as he fastens a plain {{cufflink_metal}} cufflink and pulls the cuff straight. 9-12s: a black dinner jacket settles on his shoulders; arc behind him while one hand smooths the satin lapel. 12-15s: pull back behind him as he walks toward a tall window and fastens the jacket button, ending on a full tuxedo silhouette against softly blurred city lights. Keep clothing, hands and body consistent. Detail: pleats, woven cotton, satin grain and cufflink edges. Audio: fabric rustle, small stud and cufflink clicks, silk sliding, room tone and distant city hum; no music. No cuts, face reveal, mirrors, watches, logos, monograms, brand labels, readable text, other people or recognizable skyline."
+    },
+    {
+      "slug": "ludovic-night-office-betrayal-dialogue",
+      "category": "cinematic",
+      "titleEn": "Night office: you were supposed to be my friend",
+      "titleZh": "深夜办公室：你本该是我的朋友",
+      "summaryEn": "A restrained 30-second office confrontation built on pauses, eye contact and broken trust. Keeps the full creator script with editable names in an untested HeyGen Video 1 to Seedance 2.5 adaptation.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-night-office-betrayal-dialogue",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-night-office-betrayal-dialogue",
+      "adaptedPrompt": "[Global Setting] 30-second hyper-realistic dramatic dialogue, 16:9, naturalistic indie-film look, handheld, soft grain. An empty open-plan office at night, most lights off, rain on the windows, city lights outside. Dialogue in English. No music, no subtitles, no text on screen.\n\n[Characters] {{colleague_name}}: late 30s, dark curly hair tied back, grey blazer, tired, hurt, controlled anger. {{coworker_name}}: early 40s, short beard, loosened tie, rolled sleeves, avoiding her eyes, packing his laptop.\n\n[0–6s] {{coworker_name}} closes his laptop at his desk. {{colleague_name}} stops beside him, holding a printed sheet. Quietly: \"You knew. For two weeks, you knew.\"\n\n[6–10s] {{coworker_name}} keeps packing, not looking at her: \"It wasn't my call, {{colleague_name}}.\"\n\n[10–16s] She steps closer, voice cracking: \"I covered for you. Three years, {{coworker_name}}.\"\n\n[16–21s] He finally turns, defensive, cutting in: \"And what was I supposed to do? Lose my job too?\"\n\n[21–26s] A long silence. She looks at him. Very quietly: \"You were supposed to be my friend.\"\n\n[26–30s] He opens his mouth. Nothing comes out. She puts the sheet on his desk and walks away. He stays alone, staring at it. Hold.\n\n[Camera] Handheld, close, natural movement, slow push-ins, real eye-lines.\n\n[Audio] Rain, humming ventilation, a distant elevator ding, rustling paper, real breathing, then silence.\n\n[Consistency] Same two people. Natural pauses, glances away, overlapping lines. Precise lip sync."
+    },
+    {
+      "slug": "charaspower-cyber-nun-mechanical-angel",
+      "category": "motion",
+      "titleEn": "Cyber Nun vs. the Mechanical Angel",
+      "titleZh": "赛博修女：教堂激战机械天使",
+      "summaryEn": "Combine symmetrical staging, gun-fu choreography and a mechanical-angel finale in a 15-second sci-fi anime battle. Full source wording is preserved with a separate hair-color adaptation. The author names Seedance without a version; the recommended 2.5 adaptation is untested.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-cyber-nun-mechanical-angel",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-cyber-nun-mechanical-angel",
+      "adaptedPrompt": "15-second premium sci-fi anime action, 16:9. An adult {{hair_color}}-haired cyber-nun in a black-and-white armored habit, a glowing cross-shaped visor and twin energy pistols enters a techno-gothic cathedral converted into a data center. Cables, servers, holographic prayers and broken statues fill the space. Red stained-glass light contrasts with cold white digital glow. Corrupted android saints descend from the rafters. Start in a precise symmetrical wide composition, then break into fast dynamic tracking as she slides under gunfire, ricochets energy shots through stained glass, wall-runs up a pillar and kicks one android into another. She joins her pistols into a long energy cannon. A gigantic mechanical angel unfolds behind the altar, filling the nave with rotating blades and laser halos. She sprints through the gaps, leaps onto the altar and fires the cannon, its force dragging her forward. End with the beam piercing the halo and splitting the machine vertically as the stained glass bursts outward in colored light. Fluid, readable sakuga choreography, sparks, mechanical feathers, smoke and holographic fragments. Keep the adult heroine and weapons consistent. No text, logos or watermark."
+    },
+    {
+      "slug": "elcine-tablet-exploded-view",
+      "category": "product",
+      "titleEn": "A tablet opens into an exploded view",
+      "titleZh": "平板电脑悬浮拆解展示",
+      "summaryEn": "Originally made with Wan 2.5; adapted for Seedance 2.5. A six-second reference-based concept unboxes a tablet, separates its components, and forms a logo.",
+      "author": "@ehuanglu",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 6,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "reference",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/elcine-tablet-exploded-view",
+      "zhUrl": "https://generatingvideos.com/zh/templates/elcine-tablet-exploded-view",
+      "adaptedPrompt": "Use the uploaded reference image of {{product}} as the product-appearance guide in a bright white minimalist studio with soft shadows and reflective highlights. A six-second continuous cinematic concept with a 35mm shallow-depth-of-field look.\n0–1.5s: its box rests on a sleek white table; the lid opens to reveal the tablet. Dolly in with a gentle tilt and orbit.\n1.5–3s: the tablet floats up, screen glowing softly; orbit in a side sweep to show its thin profile and reflections.\n3–4.5s: separate it into balanced floating screen, frame, chip, camera, battery and speakers. Push in, shifting focus through the components. Treat internal parts as a stylized concept, not an engineering diagram.\n4.5–6s: snap the parts back into place, then dissolve the product into particles that form the {{brand}} logo on white. Pull back slowly to center the final mark. Minimal ambient piano, gentle floating whooshes, subtle reassembly clicks and a final chime."
+    },
+    {
+      "slug": "charaspower-grandma-fruit-meteor-shield",
+      "category": "character",
+      "titleEn": "Grandma Turns Fruit into Shields Against a Meteor Shower",
+      "titleZh": "水果摊奶奶：抛出橙子挡住陨石雨",
+      "summaryEn": "An elderly fruit vendor becomes a protector: glowing fruit turns into transparent shields, and she leaps onto her cart to cover the market with a radiant dome. Tracking, aerial views and an impact beat shape a 15-second rescue.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-grandma-fruit-meteor-shield",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-grandma-fruit-meteor-shield",
+      "adaptedPrompt": "Create a 15-second photorealistic fantasy-superhero sequence in a lively daytime bazaar, 16:9. The heroine is one elderly street vendor: short and tough, deeply lined face, messy white hair, floral dress and apron, pushing a fruit cart. Keep her appearance consistent.\nMeteor fragments rain toward the crowded square. She drops her oranges, stamps the ground and summons radiant {{shield_color}} glyphs. Track rapidly beside her as she runs among fleeing shoppers and throws glowing fruit like beacons. Each fruit opens a transparent shield to protect nearby people.\nCut to an overhead view revealing the incoming meteors. Whip back to the heroine as she leaps onto her overturned cart and raises a huge luminous dome over the entire market. Show a brief slow-motion impact as a giant fireball hits the dome and bursts into harmless sparks. End wide with the market and its people safe beneath the glowing canopy.\nColorful stalls, hanging cloth, scooters, a fountain and sunlit stone buildings. Golden afternoon light, saturated colors, realistic fire embers and dust. Clear action and a playful miraculous reveal; no gore, captions, logos or watermark."
+    },
+    {
+      "slug": "minchoi-apartment-door-cloud-whales",
+      "category": "cinematic",
+      "titleEn": "Open the Door to a Sea of Cloud Whales",
+      "titleZh": "推开公寓门，走进云海鲸群",
+      "summaryEn": "Travel through an ordinary apartment door into sunrise clouds, then rise above whales and floating islands.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-apartment-door-cloud-whales",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-apartment-door-cloud-whales",
+      "adaptedPrompt": "A 15-second photoreal continuous shot with a single 24mm lens look and deep focus. No cuts or camera jumps. Night in a plain apartment hallway with beige walls, wood floor, one warm ceiling light and a white door with brass handle. A woman in a long {{coat_color}} coat walks away from camera, face never shown. Follow three steps behind at shoulder height. 0-4s: approach the door as a thin line of golden light beneath it brightens. 4-7s: she turns the handle and pulls it open; sunlight and wind stream into the hallway, lifting her hair and coat, white petals blowing past the lens. 7-10s: she steps through onto grass; the camera travels through the visible doorframe onto a cliff above a sea of clouds at sunrise. 10-15s: rise gently above her, revealing enormous whales surfacing through the clouds and distant floating islands with waterfalls. The open white door remains alone in the grass behind her, its dim hallway still visible. End wide with the small woman at lower center, open door behind and whales below. Detail: brass and painted wood, windblown grass, barnacled whale skin and mist rolling from its back. Audio: wood footsteps, handle turn, rushing wind, birds and deep whale calls. No face reveal, extra people, door redesign, lettering, symbols, logos, known fictional worlds or real landmarks."
+    },
+    {
+      "slug": "alina-skyscraper-drone-swarm-escape",
+      "category": "motion",
+      "titleEn": "Skyscraper Escape from a Drone Swarm",
+      "titleZh": "钢架高楼逃生：甩开无人机蜂群",
+      "summaryEn": "Connect steel-beam running, a crane-rope swing and a glass-corridor chase with one consistent heroine. The author’s direct reply contains the full 30-second prompt. A separate 15-second adaptation and drone-light variable are provided; not reproduced on this site.",
+      "author": "@alina_with_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/alina-skyscraper-drone-swarm-escape",
+      "zhUrl": "https://generatingvideos.com/zh/templates/alina-skyscraper-drone-swarm-escape",
+      "adaptedPrompt": "15-second cinematic survival-thriller, realistic high-budget Korean film look, 16:9. One connected location: an unfinished Seoul skyscraper at golden hour, steel beams, a yellow crane, glass corridors and an elevator shaft above the skyline. Keep one adult Korean woman, age 25, short black bob, white tank top, loose pink patterned trousers and black boots. Hundreds of sleek black drones with glowing {{drone_light}} lights chase her. No injury or blood. ARRI Alexa 65-inspired anamorphic look, warm sunlight and cool shadows, subtle flares, shallow depth of field, natural motion blur and brief slow-motion hero moments.\n0-3s: Aerial camera descends from the skyline to the steel frame. She catches her breath at the edge as the drone swarm rises behind her; whispers in English, \"Not today.\"\n3-6s: Handheld side-tracking chase. She races along a narrow beam, jumps a gap and rolls forward while drones skim past.\n6-9s: She grabs the crane rope and swings across open air; orbit to reveal the city below. Drop with her into the glass corridor; she slides as drones shatter glass behind.\n9-12s: Track backward in the corridor as the swarm fills the background. She jumps into the elevator shaft, grabs a cable and slides down through sparks.\n12-15s: She lands and ducks behind a steel beam; the pursuing drones collide in a burst of sparks. Silence, close-up: \"Try again.\" Pull back toward the sunset, then cut to black. Pounding bass, electric drone buzz, wind and impacts, with clear natural English lip sync. Maintain coherent space and character identity. No text or watermark."
+    },
+    {
+      "slug": "salma-bee-swarm-honey-bottle",
+      "category": "product",
+      "titleEn": "A bee swarm becomes a honey bottle",
+      "titleZh": "蜂群勾勒出蜂蜜瓶",
+      "summaryEn": "Originally made with Veo 3; adapted for Seedance 2.5. Choreographed bees trace a bottle, condense into honey, and reveal a floating product hero.",
+      "author": "@salmaaboukarr",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 8,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/salma-bee-swarm-honey-bottle",
+      "zhUrl": "https://generatingvideos.com/zh/templates/salma-bee-swarm-honey-bottle",
+      "adaptedPrompt": "A polished cinematic honey-product concept in an expansive clear blue sky. A precisely choreographed bee swarm traces the outline of an hourglass honey bottle and holds it in mid-air. Start with a smooth vertical crane from sky to swarm, then glide through the spiraling bees. Tighten the spirals uniformly until the bees merge into a liquid golden-amber honey form and crystallize into a {{brand}} bottle. Continue the tracking motion without cuts and settle on a centered floating close-up. The bottle has a bright yellow flip-top cap and a yellow-and-red label with a winking bee mascot. Soft natural daylight and delicate rim light define the edges and honey glow. Hold the completed bottle in crisp focus with a subtle reflection beneath. No captions or extra text beyond the product label."
+    },
+    {
+      "slug": "charaspower-spear-warrior-storm-bridge",
+      "category": "character",
+      "titleEn": "Storm-Bridge Spear Warrior: The Chain-Swing Return",
+      "titleZh": "风暴桥长矛战：借铁链跃回战场",
+      "summaryEn": "A red-haired spear warrior fights an army and giant centaur above a storm canyon. Knocked below the bridge, she swings from a chain, recovers her spear and strikes upward. Explore vertical staging, continuous weapon action and impact pauses.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-spear-warrior-storm-bridge",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-spear-warrior-storm-bridge",
+      "adaptedPrompt": "Create a 15-second epic anime spear battle, 16:9. An adult crimson-haired warrior with a powerful physique, armored thigh guards and a torn white battle coat fights alone on a bridge over a bottomless storm canyon. Dozens of armored enemies rush her.\nShe plants her spear and vaults over the first wave, spins horizontally through three attackers, lands on the railing and runs along it while deflecting arrows. She launches into a midair clash with a giant centaur commander.\nThe impact knocks her below the bridge. She catches a chain, swings beneath the structure, catches her falling spear and launches upward into the commander from below. End with the spear piercing his chest and a shockwave ripping across the bridge, throwing the remaining army back into the storm.\nDense, readable spear choreography; dynamic camera rotation, extreme depth into the canyon and sharp hit-stops. {{energy_color}} energy trails, silver lightning, rain, flying stone and dramatic cel shading. Keep the same warrior, spear, bridge and commander; follow the chain swing and upward return clearly. No captions, logos or watermark."
+    },
+    {
+      "slug": "minchoi-dragon-beneath-red-dunes",
+      "category": "cinematic",
+      "titleEn": "The Dragon Beneath the Red Dunes",
+      "titleZh": "红沙丘下的巨龙苏醒",
+      "summaryEn": "Build a five-shot fantasy reveal from trembling sand to a towering dragon and a warrior reflected in its eye.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-dragon-beneath-red-dunes",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-dragon-beneath-red-dunes",
+      "adaptedPrompt": "A 15-second photoreal fantasy scene in red dunes at dusk, natural color, gentle contrast, low sun at frame left and wind blowing left to right. Five shots with hard cuts. A lone warrior in sand-colored linen wraps and worn leather armor has a covered face and carries a long spear. An original dragon with a horned head, long neck, dark cracked volcanic scales and {{eye_color}} slit-pupil eyes is buried beneath the largest dune. 0-3s: extreme wide, low 24mm view pushes toward the small warrior at frame right and the enormous sleeping-creature-shaped dune. 3-5s: static ground-level 85mm close-up; sand trembles, cracks and slides as horn tips and a scaled brow emerge. 5-9s: over the warrior's shoulder, tilt up with a low 24mm view as the head and neck rise, sand pouring off in sheets until the dragon blocks the sun. 9-12s: side wide 35mm view trucks left; the dragon lowers its head one spear length away and exhales, forcing the warrior to brace and plant the spear. 12-15s: push into the dragon's eye, the warrior reflected inside; it blinks once. Preserve scale texture, trapped sand and woven linen. Audio: hissing wind, deep rumble, falling sand, long low exhale, then near silence. No fire, combat, wings, exposed human face, extra heads or limbs, known characters, ruins, logos or text."
+    },
+    {
+      "slug": "ludovic-neon-rooftop-motorcycle-drone-chase",
+      "category": "motion",
+      "titleEn": "Neon Rooftop Motorcycle Chase",
+      "titleZh": "雨夜屋顶摩托：逃离无人机追逐",
+      "summaryEn": "A motorcycle races across rain-soaked neon rooftops, pursued by drones. It clears an alley, a glass canopy and a rooftop garden before cutting to black mid-jump toward a highway. Practice tracking shots, readable geography and continuous stunt beats.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-neon-rooftop-motorcycle-drone-chase",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-neon-rooftop-motorcycle-drone-chase",
+      "adaptedPrompt": "15-second condensed photoreal cinematic motorcycle chase, 16:9, heavy rain in a neon megacity. Wet roofs reflect {{neon_colors}} abstract billboards with no readable text. No dialogue.\nTrack mainly from the side, left to right. Roofs form a descending row so every jump goes slightly down. Drones stay behind on frame-left; an elevated highway appears far ahead on the right.\nOne helmeted rider in black armored racing gear rides the same matte-black sport bike with a white headlight and red tail light. Three small black quad-rotor security drones have bright red eyes.\n0-1s: Low side tracking as the bike races across puddles, spraying rain and neon reflections.\n1-3s: Three drones emerge behind it and fire white warning beams into wet concrete just behind the rear wheel. Steam bursts up; the rider accelerates.\n3-5.5s: Jump from the first rooftop to the next lower roof. Show convincing weight, hard tire contact, compressed suspension and brief metal-edge sparks.\n5.5-8s: Ride up a collapsed metal sign used as a ramp and jump a wide skyscraper alley. Follow the airborne bike from the side, with streets far below.\n8-10.5s: Land on a lower glass canopy. Cracks spread beneath the wheels; continue right without stopping as drones cross behind.\n10.5-13s: Blast through a rooftop garden, throwing leaves, soil and planter water into the headlight beam.\n13-15s: Launch from the garden roof toward the distant elevated highway. Cut to black in mid-flight before landing; sudden silence.\nFast stable tracking, readable distances, no random angles. Keep rider, bike and drones consistent; realistic suspension and landings, no body-bike merging. Engine roar, wet-tire hiss, heavy rain, drone buzz, electrical zaps, landing thuds, scraping metal, cracking glass, splashing water and rushing wind."
+    },
+    {
+      "slug": "salma-tennis-ball-loop",
+      "category": "product",
+      "titleEn": "A tennis court hidden inside a ball",
+      "titleZh": "网球里藏着一座球场",
+      "summaryEn": "Originally made with Veo 3; adapted for Seedance 2.5. Open a macro tennis ball, follow the player’s return, and reform the starting ball for a loop.",
+      "author": "@salmaaboukarr",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 8,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/salma-tennis-ball-loop",
+      "zhUrl": "https://generatingvideos.com/zh/templates/salma-tennis-ball-loop",
+      "adaptedPrompt": "S -Scene\nA hyper-real macro tennis ball sits against a black background. It slowly cracks open like a shell, revealing a surreal spherical interior: a miniature curved clay court embedded within the felt-lined shell. A female tennis player stands centered, framed in the middle third.  \n\nP -Performance & Motion \nAs the shell opens, the camera pivots and dollies in. The player draws back, exhales, then grunts as she strikes the ball. The camera shifts to track the spinning ball in slow motion as it accelerates toward the right third of the frame. Just before impact, the ball’s rotation intensifies  and instead of colliding with the lens, it spins seamlessly back into position, reforming the original macro shot.\n\n I-Imagery & Style \nShot in editorial realism, soft top down lighting with curved, tactile shadows. The ball’s surface is matte {{color}} with a white seam. The court interior features a floating net, stylised fencing, and ambient lights. It feels premium, surreal, and believable, like a product film for a luxury sport brand.\n\n N-Narrative Loop \nThe spinning ball transforms into the original closed macro ball  same angle, same lighting  completing a perfect visual loop. Ends on a still close up. No text throughout"
+    },
+    {
+      "slug": "alina-platypus-swamp-chase",
+      "category": "character",
+      "titleEn": "Platypus Escape: Mudslide to a Cliffhanger",
+      "titleZh": "鸭嘴兽大逃亡：泥坡滑行与悬崖急刹",
+      "summaryEn": "A tiny platypus flees a wolf and crocodile through a swamp, muddy slope and canyon road, sliding past obstacles toward an absurd cliffhanger. Explore three-character chases, cartoon reactions and comic pacing.",
+      "author": "@alina_with_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/alina-platypus-swamp-chase",
+      "zhUrl": "https://generatingvideos.com/zh/templates/alina-platypus-swamp-chase",
+      "adaptedPrompt": "Create a condensed 30-second cinematic 3D cartoon comedy chase, 16:9. Begin in a misty sunrise swamp with mossy trees, then race onto a dusty canyon road. A tiny fluffy {{fur_color}} platypus has a duck bill, large expressive eyes and a flat beaver tail. A grumpy gray wolf and huge green crocodile with glowing yellow eyes chase it. Maintain all three characters throughout.\n0-6s: Dynamic low tracking: the crocodile snaps its jaws and the wolf leaps. The panicked platypus narrowly escapes. A red clown nose becomes stuck on the wolf's snout, giving the chase a comic beat.\n6-15s: The platypus slides belly-first down a muddy slope and onto the dirt road. The crocodile accelerates behind it through dust and sparks; the wolf rides on the crocodile's back. Fast turns and near misses remain readable.\n15-24s: The platypus dodges a rope and a wooden pole. A beehive hangs from a dead tree. Bees swarm the wolf, giving it exaggerated red boxing-glove-shaped sting swellings as it screams and scrambles away.\n24-30s: The platypus skids to the cliff edge and freezes in terror. The crocodile's wide-open jaws loom directly behind it. Hold the absurd cliffhanger; no resolution or gore.\nSlapstick timing, exaggerated faces, speed lines, motion blur, tracking camera and low angles. Mud and dust splashes, warm sunlight and god rays, shallow depth of field, detailed fur/scales and saturated colors. No captions, logos or watermark."
+    },
+    {
+      "slug": "minchoi-butterfly-snow-leopard-awakening",
+      "category": "cinematic",
+      "titleEn": "A Butterfly Wakes the Snow Leopard",
+      "titleZh": "蝴蝶落在雪豹鼻尖，唤醒雪山清晨",
+      "summaryEn": "Follow a butterfly across a sunlit snow valley, then settle on a snow leopard waking beneath its wings.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-butterfly-snow-leopard-awakening",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-butterfly-snow-leopard-awakening",
+      "adaptedPrompt": "A 15-second photoreal wildlife shot, natural color, gentle contrast and true fur texture. One continuous take, no cuts. Dawn in a snowy mountain valley, golden sunlight from the left. A single {{butterfly_color}} butterfly flies one meter above fresh snow toward a rocky ledge. 0-4s: smooth low FPV camera follows close behind the butterfly over wind-carved drifts and glittering ice crystals. 4-7s: it clears the ledge, revealing a sleeping snow leopard curled on the rock, tail around its paws. The camera slows and arcs toward its head. 7-10s: the butterfly lands on the bridge of the leopard's nose, wings opening gently; settle at eye level in three-quarter close-up. 10-13s: whiskers twitch, both pale green-grey eyes open and look inward toward the butterfly. 13-15s: hold on the calm face and one cloud of breath as the wings flex. Show frosted guard hairs, stable rosettes, iris fibers and delicate wing scales. Audio: mountain wind, faint wing flutter, soft blowing snow and one slow breath. No music, text, logos, people, extra animals, extra eyes or ears, snarling or standing up."
+    },
+    {
+      "slug": "umesh-coastal-bridge-helicopter-tsunami-escape",
+      "category": "motion",
+      "titleEn": "Coastal Motorcycle Escape: Bridge, Helicopter and Tsunami",
+      "titleZh": "沿海摩托逃生：断桥、坠机与海啸",
+      "summaryEn": "Link a landslide, bridge leap, falling helicopter, meteor impact, tsunami jump and tunnel collapse in one continuous coastal chase. Preserve spatial continuity and a near miss every two seconds. The full source prompt is retained separately from an editable shorter adaptation; not reproduced on this site.",
+      "author": "@umesh_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/umesh-coastal-bridge-helicopter-tsunami-escape",
+      "zhUrl": "https://generatingvideos.com/zh/templates/umesh-coastal-bridge-helicopter-tsunami-escape",
+      "adaptedPrompt": "15-second photoreal cinematic VFX, 16:9, fixed 24mm lens, one continuous unbroken shot. A coastal mountain road links a suspension bridge, expressway, rising ramp, short tunnel and ridge. Keep one adult rider in black tactical armor and full-face helmet, on one {{bike_color}} futuristic motorcycle with dark exposed machinery, black saddle, amber accents and exactly two inline hollow ring wheels. Preserve forward momentum and coherent geography.\n0-2s: Open high over the sunrise coast, dive behind the speeding bike, then sweep alongside at wheel height. At 2s thread between converging landslide boulders before they bury the road.\n2-4s: Overtake into front three-quarter tracking. Bridge cables snap and the deck falls; use a tilted slab to jump the gap at 4s, then land with believable suspension compression.\n4-6s: A burning helicopter falls across the road. Drop the camera low beside the bike as the rider ducks under its fuselage and sweeping rotor at 6s, escaping the fireball behind.\n6-8s: Track backward ahead of the bike. Bank around a flaming meteor fragment and duck beneath a falling sign at 8s; arc to a side view.\n8-10s: Rise beside the bike to reveal a towering turquoise tsunami. Race up a collapsing ramp and jump above the crest at 10s, then land on the upper road.\n10-12s: Follow through an earthquake-damaged tunnel. Bank onto raised pavement, duck under a falling slab and clear the exit at 12s as it collapses.\n12-15s: Skim low alongside through a mountain curve, then rise to a grand aerial view of the ruined coast; the rider speeds toward the golden horizon.\nUse uniform 25% world/camera speed only for 0.3s centered on 2,4,6,8,10,12s; full speed otherwise. Realistic debris, water, fire and tire contact. Engine, wind, crashing metal and water; orchestral finish. No cuts, teleportation, duplicate riders/bikes, extra wheels, text or watermarks."
+    },
+    {
+      "slug": "elcine-bottle-beach-party",
+      "category": "product",
+      "titleEn": "A bottle opens a beach party",
+      "titleZh": "一只瓶子展开海滩派对",
+      "summaryEn": "Originally made with Veo 3; adapted for Seedance 2.5. A cap pop triggers palms, lights, a driftwood DJ booth and a beach-wide transformation.",
+      "author": "@ehuanglu",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 8,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/elcine-bottle-beach-party",
+      "zhUrl": "https://generatingvideos.com/zh/templates/elcine-bottle-beach-party",
+      "adaptedPrompt": "Cinematic magical realism. Start ultra-close on a cold, dewy {{brand}} bottle alone on a weathered beach table. It hums and vibrates; the cap pops in slow motion with a burst of citrus. The whole environment unfolds from inside: palms rise, string lights assemble, speakers build in the air, and shifting sand becomes a dance floor. A driftwood DJ booth assembles, a fire pit lights, surfboards become signs, and a dancing crowd materializes. Zoom out and crane overhead as this rapid timelapse transforms a quiet golden-hour beach into a neon-lit rave. Music starts as the party takes shape. Finish with the labeled bottle in the foreground and the beach party in full swing behind it. Condensation remains visible on the bottle. No added captions or screen text."
+    },
+    {
+      "slug": "charaspower-blind-master-courtyard",
+      "category": "character",
+      "titleEn": "Blind Master: One-Shot Courtyard Showdown",
+      "titleZh": "盲眼宗师：庭院四敌一镜制胜",
+      "summaryEn": "Four attackers surround a blind master in a courtyard. With a cane, small sidesteps and precise redirects, he defeats them in one continuous 20-second shot. Practice clear combat geography, economical movement and a spoken closing beat.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 20,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-blind-master-courtyard",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-blind-master-courtyard",
+      "adaptedPrompt": "Create one seamless 20-second photorealistic martial-arts shot, 16:9. ARRI Alexa 35/anamorphic look, bright high-contrast daylight, subtle dust, strong shadows and elegant cloth movement in a clean stone courtyard between concrete walls and old temple architecture. Use smooth orbits, low tracking, slow-motion accents and speed ramps; readable positions and realistic body mechanics.\nAn elderly blind master has white hair, a lined face, clearly visible pale blind eyes, no glasses, a thin but powerful build and a calm expression. He wears {{robe_color}} traditional clothes and holds a walking cane. Four adult men in dark streetwear surround him. Maintain character continuity, normal proportions, no gore or logos.\n0-5s: Low medium-wide tracking: the master stands at center, lightly leaning on his cane as four men circle. Move closer to his pale eyes and loosening hand without cutting. One attacker rushes.\n5-10s: Slow orbit, then speed ramp: he tilts his head, senses the attack, slips aside by inches and redirects the first man with a minimal hand motion. His cane sweeps another man's legs.\n10-15s: Dynamic handheld tracking: the others attack together. He flows through a palm redirect, elbow, pivot, spinning cane strike and soft sidestep. Each move is economical and clear. The attackers lose balance and collide.\n15-20s: Hero push-in to a final wide reveal: the last man lunges. The master stops him with two fingers to the chest and sends him sliding backward with controlled force. Silence. All four are down. He lifts his cane, turns his blind eyes to the lens and says in English: \"You rely on sight. I rely on truth.\"\nSubtle time-bending feel; precise choreography, stable geography and no cuts, subtitles or watermark."
+    },
+    {
+      "slug": "ludovic-rainforest-crystal-cathedral-halo",
+      "category": "cinematic",
+      "titleEn": "Rainforest Crystal Cathedral Halo",
+      "titleZh": "雨林水晶教堂：碎片升起化作光环",
+      "summaryEn": "A crystal cathedral resonates in a rainforest, releasing floating shards. Glide through the nave and rise above the canopy as the pieces gather into a luminous halo. Practice a continuous camera ascent and upward disintegration.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-rainforest-crystal-cathedral-halo",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-rainforest-crystal-cathedral-halo",
+      "adaptedPrompt": "15-second condensed photoreal sacred spectacle, 16:9, rich elegant VFX. Deep in a lush tropical rainforest stands one enormous translucent crystal cathedral: pointed glass arches, long nave, stained-glass vaults in {{jewel_colors}}, crystal vines like chandeliers, mossy pillars and drifting mist. Warm golden sunlight. No people, dialogue or text.\n0-2s: Wide forest-floor view. Sunlight through the arches casts rainbow beams across ferns and moss. Begin a slow continuous forward camera glide.\n2-5s: A deep pure crystal resonance begins. Interior light gently pulses; fine luminous cracks spread through pillars and arches.\n5-9s: Glide through the nave as vaults and suspended crystal vines break into thousands of glowing shards. Every shard rises and floats instead of falling, turning slowly in prismatic sunlight. Elegant dissolution, never a violent explosion.\n9-12s: Without cutting, smoothly rise through the dissolving glass canopy. Shards pass near the lens, mixing stained-glass colors, jungle mist and leaves into moving rainbow light.\n12-15s: Emerge above the treetops. Floating fragments gather into one immense stained-glass halo, gently rotating in open sky. Rainbow rays illuminate the rainforest and mist below. End holding on the luminous ring.\nOne smooth slow movement: wide view, glide through nave, vertical ascent. No cuts or shaky camera. Keep the same cathedral, rainforest and golden light; shards always rise. Audio: birds, dripping water, jungle ambience, crystal resonance growing into a choir-like harmony, delicate glass tinkling, shimmering upward whooshes and a warm sustained final chord."
+    },
+    {
+      "slug": "charaspower-subway-exorcist-ribbon-battle",
+      "category": "motion",
+      "titleEn": "Subway Exorcist: A Ribbon-Blade Battle",
+      "titleZh": "地铁驱魔战：红缎带穿梭咒灵群",
+      "summaryEn": "A subway crowd freezes as an exorcist turns a paper talisman into a ribbon-blade. She swings around pillars and train doors before sealing a giant curse that swallowed a train. Practice anime action, environmental choreography and impact frames.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-subway-exorcist-ribbon-battle",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-subway-exorcist-ribbon-battle",
+      "adaptedPrompt": "Create a 15-second dark contemporary anime action sequence in a fluorescent subway station, 16:9. The lead is an adult black-haired exorcist in a fitted white ceremonial uniform and red gloves, with a paper talisman wrapped around one arm. Maintain the same character throughout.\nShe enters the platform; every passenger freezes and turns toward her. Black shadow curses peel away from their bodies. She tears off the talisman and transforms it into a glowing {{ribbon_color}} ribbon-blade. Show a strong anticipation pose, then explosive high-density sakuga movement: she anchors the ribbon around pillars, train doors and overhead rails to whip through the swarm and reverse direction sharply.\nA huge faceless curse rises from the tunnel and swallows an incoming train. She lets the ribbon pull her toward its mouth, loops it around the jaw, runs vertically over its face and presses both hands into the glowing seal between its eyes. Use a brief red-white graphic impact frame as the creature collapses inward like crushed paper.\nEnd with normal passengers moving again while she calmly ties the ribbon around her arm. Rapid reaction close-ups, strong perspective changes, coherent environmental choreography, sickly green fluorescent light, crimson energy, smoke, paper scraps and black particles. Keep the action readable; no gore, captions, logos or watermark."
+    },
+    {
+      "slug": "elcine-logo-to-luxury-watch",
+      "category": "product",
+      "titleEn": "A liquid-metal logo becomes a watch",
+      "titleZh": "液态标志凝成腕表",
+      "summaryEn": "Originally made with Veo 3; adapted for Seedance 2.5. A continuous product reveal turns a floating logo into particles, a watch and a quiet showroom.",
+      "author": "@ehuanglu",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/elcine-logo-to-luxury-watch",
+      "zhUrl": "https://generatingvideos.com/zh/templates/elcine-logo-to-luxury-watch",
+      "adaptedPrompt": "A futuristic minimalist product concept with photorealistic cinematic lighting and seamless transitions. In a softly lit gradient void, a floating {{brand}} logo reflects like polished liquid metal. Begin a slow push-in. Without a cut, its edges melt into weightless nanotech particles, which drift and condense into {{watch}}. The watch gently rotates as it forms above a brushed-aluminum table with frosted-glass inlays and a soft underglow. Keep moving continuously as curved white walls and floating light panels fade into a clean showroom around it. Add restrained volumetric rays, fine airborne dust and a gentle light ripple across the table. Glide through macro views of the crown, polished metal, glass and reflections along one continuous path. Pull back to frame the completed watch with the logo beside it; let the setting fade to a white gradient. Soft futuristic ambient music and delicate digital chimes support the uninterrupted flow."
+    },
+    {
+      "slug": "charaspower-cursed-swordswoman-horned-titan",
+      "category": "character",
+      "titleEn": "Cursed Swordswoman: The Titan-Splitting Slash",
+      "titleZh": "红月女剑士：一刀斩开巨人光束",
+      "summaryEn": "A black-haired swordswoman races through a burning capital, vaults from crumbling walls and a falling bell, then cuts through a horned titan’s eye beam. Explore extreme scale, readable high-speed action and a delayed-impact finale.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-cursed-swordswoman-horned-titan",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-cursed-swordswoman-horned-titan",
+      "adaptedPrompt": "Create a 15-second epic dark-fantasy anime action sequence, 16:9. An adult cursed swordswoman with long black hair, glowing {{eye_color}} eyes and shattered obsidian armor stands in a ruined imperial capital. Demonic soldiers flood burning streets while a colossal horned titan rises behind the palace.\nShe lowers her katana; blue-black energy coils around her legs. She accelerates across the battlefield, severs weapons, deflects arrows at close range, slides beneath giant claws and springs off collapsing walls. Delayed sword cuts erupt behind her. Keep each action readable.\nThe titan slams both fists into the city. Its shockwave launches her through a cathedral tower. She twists midair, kicks off a falling bell, runs vertically along its arm and reaches its face. Its huge red eye charges a devastating beam.\nShe draws her sword back with both hands. Briefly freeze the frame, then release one vast crescent slash through the beam, titan and storm clouds. She lands and slowly sheathes her katana in complete silence. Only then does the titan split vertically from head to waist, with a gigantic crimson explosion across the skyline behind her.\nUltra-fluid sakuga; extreme foreshortening, fast whip pans and dramatic low-angle tracking; detailed cel shading, smear frames, speed lines and black-and-white impact frames. Blend 2D characters with detailed 3D ruins. Crimson moonlight, blue-black cursed energy, sparks, ash, lightning, red reflections and falling masonry create an apocalyptic atmosphere. Preserve the final silent beat before the delayed impact; no subtitles, logos or watermark."
+    },
+    {
+      "slug": "umesh-apocalypse-motorcycle-escape",
+      "category": "cinematic",
+      "titleEn": "Motorcycle Escape Through Six Disasters",
+      "titleZh": "空心轮摩托穿越六重末日",
+      "summaryEn": "Link meteors, wildfire, earthquake, avalanche, dam flood and volcanic collapse in one flowing motorcycle escape. Practice tracking-camera continuity and timed near misses.",
+      "author": "@umesh_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/umesh-apocalypse-motorcycle-escape",
+      "zhUrl": "https://generatingvideos.com/zh/templates/umesh-apocalypse-motorcycle-escape",
+      "adaptedPrompt": "15-second photoreal cinematic VFX action, 16:9. One continuous unbroken shot with a fixed 24mm lens. A coherent mountain-coast road links forest, canyon, viaduct, dam and higher ground. No cuts or teleports.\nAn {{bike_color}} futuristic motorcycle with dark exposed machinery, black saddle, amber accents and exactly two inline hollow ring wheels races forward at extreme speed. The same adult rider wears matte-black tactical armor and a full black helmet throughout. Keep both wheels, rider and obstacles readable; preserve forward momentum and continuous geography.\n0-2s: Sweep from high rear view down beside the bike. Meteors streak across storm clouds; at 2s the rider narrowly slips between a flaming tumbling rock and the cliff barrier.\n2-4s: Arc ahead and look back as it races into a burning forest. At 4s it clears falling flaming trunks and a fire vortex.\n4-6s: Flow into a low side angle through a canyon. At 6s the rider banks along a buckling slab, clearing an earthquake fault and falling boulder.\n6-8s: Curve to front three-quarter tracking on a viaduct. At 8s pass a rotating ice-rock mass just before the avalanche engulfs the road.\n8-10s: Track at wheel height across a dam. At 10s jump a broken roadway gap above flood spray and concrete debris; land cleanly.\n10-12s: Overtake and look back toward a volcanic cliff road. At 12s clear its widening break onto stable mountain rock as the supports collapse.\n12-15s: Sweep low beside the accelerating bike, then rise into a grand aerial panorama of meteors, fire, avalanche, ruptured dam, flood and volcano behind it. End still moving toward survival.\nUse 25% global speed only for 0.3 seconds centered on 2,4,6,8,10,12s; full speed elsewhere. Physically convincing water, ash, snow, rock, dust and debris; triumphant blockbuster scale."
+    },
+    {
+      "slug": "charaspower-sky-whales-phone-footage",
+      "category": "motion",
+      "titleEn": "Sky Whales: A Second Reveal Through a Shaky Phone",
+      "titleZh": "天空鲸群：手机镜头里的第二次惊呼",
+      "summaryEn": "A passerby films a blue whale swimming between skyscrapers. Its mist catches a rainbow, then a wider view reveals a second, larger whale. Shaky framing, imperfect zoom and spontaneous reactions build a 20-second surreal reveal.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 20,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-sky-whales-phone-footage",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-sky-whales-phone-footage",
+      "adaptedPrompt": "Create 20 seconds of fictional, ultra-realistic amateur smartphone VFX footage in bright daylight, 16:9. Setting: {{city_setting}}, with pedestrians, traffic, glass towers and blue sky. Raw handheld camera, imperfect framing, bad digital zoom, autofocus hunting, rolling shutter, compression artifacts and wind on the microphone. No cinematic stabilization.\n0-4s: Film the street casually. People stop and look upward. The filmer says in English: \"Yo... what is everyone looking at?\"\n4-8s: Whip toward the sky. A gigantic blue whale silently swims through the air between skyscrapers. The zoom overshoots. The filmer reacts: \"WHAT?! That's a freaking whale!\"\n8-14s: Follow the whale passing above the avenue. Its huge shadow crosses buildings and traffic. Birds scatter and pedestrians raise phones.\n14-18s: The whale gently rolls and releases a giant misty breath above the rooftops. Sunlight forms a rainbow through the spray.\n18-20s: Zoom wide to reveal a second, even larger whale emerging behind the skyline. The filmer says: \"There's TWO?!\" The camera shakes violently, then hard cut.\nBelievable giant scale, realistic whale anatomy, natural crowd reactions and English voice reactions. No text, logos or watermark."
+    },
+    {
+      "slug": "salma-mist-suitcase-reveal",
+      "category": "product",
+      "titleEn": "Mist turns a clear suitcase solid",
+      "titleZh": "烟雾旋转凝成行李箱",
+      "summaryEn": "Originally made with Veo 3; adapted for Seedance 2.5. In a white studio, colored mist fills a transparent suitcase and turns into a solid shell.",
+      "author": "@salmaaboukarr",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 8,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/salma-mist-suitcase-reveal",
+      "zhUrl": "https://generatingvideos.com/zh/templates/salma-mist-suitcase-reveal",
+      "adaptedPrompt": "Cinematic editorial product shot in a seamless white cyclorama with a softly reflective floor, no visible fixtures or textured background. An upright transparent suitcase stands centered. In under 2 seconds, {{color}} volumetric mist fills the case. It spins on its vertical axis and transforms mid-spin into a solid {{color}} ribbed hard-shell suitcase, keeping chrome latches and a telescopic handle. Move the camera in a precise dolly from 2.5m to 1.5m over 5 seconds, then hold the hero shot. Soft even light wraps the product with minimal shadows. Stop the spin cleanly; let faint mist dissipate near the base and fade to white. No people, captions or additional text."
+    },
+    {
+      "slug": "alina-dragon-apple-cider-chaos",
+      "category": "character",
+      "titleEn": "Dragon Cider Chaos: One Apple at a Time",
+      "titleZh": "粉龙榨苹果汁：果园里的喜剧灾难",
+      "summaryEn": "A helpful giant dragon stomps an apple barrel into a juice geyser and wears the barrel like a boot. A patient woman teaches a gentler touch, ending in a warm cider-yard celebration. Explore comic scale, liquid effects and a complete story arc.",
+      "author": "@alina_with_ai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/alina-dragon-apple-cider-chaos",
+      "zhUrl": "https://generatingvideos.com/zh/templates/alina-dragon-apple-cider-chaos",
+      "adaptedPrompt": "Create a 30-second photorealistic fantasy comedy, 16:9, warm golden-hour light, 35mm look, shallow depth of field. An autumn apple-orchard cider yard has a stone cottage, apple trees, wooden barrels, bottles and red-apple baskets.\nAn adult woman with light-brown hair in a bun wears a beige sweater and cream apron. A giant {{dragon_color}} dragon, larger than the cottage, has cream belly scales, pink spikes, translucent pink-orange wings and pink claws. He is eager, clumsy and sweet. Show his whole body in wide shots; keep both characters and the yard consistent. Only these two appear; no animals or insects. The woman speaks natural English with accurate lip-sync. The dragon only rumbles, huffs and purrs.\n0-4.3s: She fills a barrel with apples beside his enormous feet, wipes her forehead and smiles. \"Almost ready! Now they just need to be pressed, gently.\" He lifts one foot. \"Oh! Do you want to help? One apple at a time, okay?\"\n4.3-9s: Wide shot: he rears up, wings spread, and stomps the barrel. An enormous geyser of juice and apples rains over the yard.\n9-13.9s: Front close-up: she is drenched, with pulp in her hair and on her apron; apples and bottles lie behind her. She freezes, shouts \"Look what you did!\", then smiles and opens her arms.\n13.9-18.1s: He hops on one foot, the barrel stuck on the other like a boot, sloshing juice, then slips and sits down. She laughs: \"You look like you're wearing a boot!\"\n18.1-25s: She removes the barrel, wipes her face and demonstrates tiny hand-steps: \"Slow. Steady. Tiptoe, like this.\" His claw lowers one apple into a clean barrel; a thin golden juice stream drips inside. \"Yes! Perfect! Keep going!\"\n25-30s: Sunset glows through finished cider bottles. She hugs his lowered snout: \"You did it. Thank you, big guy!\" He purrs and delicately lifts a tiny cider cup. Hold the ending.\nRealistic juice, apples and splash physics; expressive acting, comic scale. No slow motion, modern objects, extra characters, subtitles or watermark."
+    },
+    {
+      "slug": "ludovic-endless-elevator-pov",
+      "category": "cinematic",
+      "titleEn": "The Elevator Behind the Elevator",
+      "titleZh": "电梯门后，还是同一部电梯",
+      "summaryEn": "Descend in a fixed first-person elevator view. Empty offices, a flooded hallway and an identical cabin build toward one silent figure. Practice confined-space suspense, sound cues and a repeating-space reveal.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-endless-elevator-pov",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-endless-elevator-pov",
+      "adaptedPrompt": "30-second photoreal cinematic horror sequence, 16:9. One continuous first-person shot at eye level, facing the closed doors of {{elevator_style}}. Scratched brass doors, dark wood walls, a stained side mirror, one flickering ceiling bulb, and a semicircular dial engraved with unknown symbols. The viewer has no visible body or hands. No captions, readable numbers, music or dialogue.\n0–4s: Descend slowly. Deep mechanical hum, creaking cables, slight cabin vibrations. The dial needle moves.\n4–9s: A heavy jolt. Doors open onto a deserted office corridor: overturned chairs, scattered papers, distant dim light. Hold the empty space, then close the doors.\n9–14s: Descend again. The light flickers harder, the needle twitches, and faint scratching comes from the ceiling.\n14–19s: The second stop reveals a flooded corridor with black water, peeling walls and a swinging bare bulb. A distant door quietly closes. Shut the elevator doors.\n19–24s: Descend faster; the cabin rattles. Brief dark flickers. The side mirror still reflects the empty cabin.\n24–30s: A soft chime. Doors open slowly onto the inside of an identical elevator. {{final_figure}} stands motionless in its center, back turned. The bulb flickers once; hold in complete silence.\nKeep the same cabin and symbolic dial throughout. Fixed POV with only subtle vibrations, no cuts or fast camera moves. Film grain, realistic dim light and restrained tension. Each stop reveals a new space. Never show the figure from the front."
+    },
+    {
+      "slug": "charaspower-frost-crystal-title-shatter",
+      "category": "motion",
+      "titleEn": "FROST: Crystal Growth and an Exploding Ice Title",
+      "titleZh": "冰晶片头：FROST凝结与碎裂",
+      "summaryEn": "Follow a tiny ice crystal as branching growth forms a transparent title, then watch cracks turn the letters into a frozen particle storm. Explore material close-ups, typography reveals and shattering transitions.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-frost-crystal-title-shatter",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-frost-crystal-title-shatter",
+      "adaptedPrompt": "Create a 15-second cinematic VFX title reveal in complete darkness, 16:9. Begin with one microscopic ice crystal at the center. It branches outward with intricate organic complexity. Race alongside the growth as frost spreads rapidly across a huge invisible surface, forming sharp translucent crystals. Cold vapor and suspended ice particles catch blue-white volumetric light.\nPull back to reveal the word \"{{title_word}}\", with every letter formed from dense clear glacial ice, trapped bubbles and internal fractures. Hold the complete readable word briefly. Hairline cracks race through every letter. Push toward the title as the last crack reaches its center; the letters shatter into a dense storm of crystalline fragments around the lens.\nPhotorealistic ice refraction, intricate branching, crisp cinematic typography and a premium theatrical VFX finish. Preserve the same title spelling throughout. Only the requested title text; no extra captions, logos or watermark."
+    },
+    {
+      "slug": "minchoi-birch-water-product",
+      "category": "product",
+      "titleEn": "A sparkling-water ad in four shots",
+      "titleZh": "一瓶气泡水的四镜头产品广告",
+      "summaryEn": "Min Choi’s Kling 4.0 example, adapted for Seedance 2.5. A 15-second product sequence moves from label detail to pouring and a final bottle lift; upload a product image.",
+      "author": "@minchoi",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 15,
+        "resolution": "720p",
+        "aspectRatio": "9:16",
+        "mode": "reference",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/minchoi-birch-water-product",
+      "zhUrl": "https://generatingvideos.com/zh/templates/minchoi-birch-water-product",
+      "adaptedPrompt": "Create a clean, bright 15-second premium product commercial using the uploaded product reference image. Preserve the bottle shape and packaging from that image. The product is {{product}} with a dark-green label reading \"{{brand}}\" and \"SPARKLING BIRCH WATER\". Crystal-clear liquid, fine bubbles and condensation on glass. Four shots:\n0-3s: A macro close-up slides slowly along the bottle. The label fills the frame, bubbles rise inside and condensation beads on the glass.\n3-7s: Side angle at counter height. A hand in a rust-orange coat sleeve lifts the bottle by its shoulder and pours sparkling water into a heavy glass tumbler. Fine bubbles race upward.\n7-11s: Front angle with the label facing the camera. The hand sets the bottle upright beside the full glass.\n11-15s: Medium shot across the counter. Another hand in an olive jacket sleeve takes the bottle by the neck and lifts it toward the lens, label facing camera.\nSoft window light from the left, pale oak counter, warm-white wall. Keep the label crisp and readable throughout. Gentle fizz and a soft glass clink. Match the reference product consistently across all four shots."
+    },
+    {
+      "slug": "ludovic-dojo-master-tea-dodges",
+      "category": "character",
+      "titleEn": "Unspilled Tea: The Master Dodges Every Strike",
+      "titleZh": "端茶不洒：老宗师从容避拳",
+      "summaryEn": "An impatient young fighter attacks while a seated master evades with tiny movements, never spilling his tea. Readable choreography, a slow-motion steam beat and a respectful final bow form a 30-second martial-arts comedy.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-dojo-master-tea-dodges",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-dojo-master-tea-dodges",
+      "adaptedPrompt": "Create a 30-second photoreal cinematic martial-arts comedy, 16:9. A traditional wooden dojo at sunset: polished floor, paper sliding doors open to a quiet garden, golden light and floating dust. Calm, elegant, gently funny. No dialogue or on-screen text.\nAn 80-year-old bald master with a long white beard and {{robe_color}} robe sits cross-legged on a cushion at the center, holding a small ceramic teacup in his right hand. An athletic man in his early 20s, short black hair, black training gi and black belt, is intense and impatient.\n0-4s: Stable wide shot. The seated master sips tea; the young man bows quickly a few meters away and takes his fighting stance.\n4-10s: A straight punch misses as the master moves his head just centimeters. A spinning kick misses when he tilts back slightly. The tea stays still.\n10-17s: Rapid punches, kicks and combinations; each misses with a tiny calm head or shoulder movement. The master remains seated and spills nothing. Brief slow motion: a kick passes above the cup and its steam swirls around the foot.\n17-23s: A final flying kick. The master leans back slightly; the youth flies past, loses balance, rolls across the floor and ends seated, exhausted and disheveled.\n23-30s: Silence. Still in place, the master calmly sips tea and smiles kindly. The youth laughs in disbelief and bows his head to the floor in respect. Hold on golden light.\nStable wide/medium framing and smooth push-ins; readable choreography, brief slow-motion near misses, no shaky camera or rapid cuts. Keep both characters and dojo consistent. Master never stands or spills tea. Clean anatomy, no body contact or extra limbs. Audio: garden birds, creaking floor, punch/kick swishes, soft tea sip, heavy breathing and gentle bamboo flute, then calm."
+    },
+    {
+      "slug": "ludovic-grounded-warehouse-fight",
+      "category": "cinematic",
+      "titleEn": "Warehouse Fight: Missed Punches and Real Weight",
+      "titleZh": "仓库搏斗：落空的拳头与真实疲惫",
+      "summaryEn": "Two clearly distinguishable men fight in a night warehouse, scattering tools, missing punches and losing their footing before separating exhausted and raising their fists again. Practice an uncut two-person action scene, stable geography and realistic physical weight.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-grounded-warehouse-fight",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-grounded-warehouse-fight",
+      "adaptedPrompt": "30-second photoreal grounded hand-to-hand fight, 16:9, practical industrial realism, cinematic grain. Old warehouse at night: concrete floor, pallets, rusty shelves, hanging chains, a heavy workbench and tools, harsh ceiling lamps, blue moonlight and dust through dirty high windows. No blood, CGI, superhero moves, impossible acrobatics, dialogue, music or screen text.\nKeep two distinct men in their 30s. A: short dark hair, clean-shaven, white T-shirt, grey cargo pants, black boots. B: longer brown hair, short beard, {{hoodie_color}} hoodie with hood down, dark jeans, brown boots. Never merge or swap faces/clothes.\nFixed side-view geography: workbench LEFT; shelves and pallets RIGHT; chains middle. A begins left, B right.\n0-2s: Medium-wide handheld. Both raise fists, breathe hard and slowly circle under a swinging lamp.\n2-7s: B rushes and shoves A backward into the left workbench. Tools scatter and clatter; lamp swings and shadows sweep the walls.\n7-13s: A pushes off the bench with short realistic punches. B blocks one, takes one to the shoulder; a third misses completely and A stumbles forward with its momentum. Heavy breathing.\n13-18s: Move toward the right shelves. B's wide punch misses and hits metal with a clang. A slips on dusty footing, catching himself on a pallet.\n18-23s: Brief clinch: grab shoulders, push and pull for two seconds, then break apart and stagger back. B brushes the hanging chains, rattling them.\n23-30s: Several meters apart, exhausted, hands on knees; slowly raise fists again and circle. Hold on breathing, lamp creak and drifting dust.\nOne uncut real-time shot. Close, physical, reactive handheld medium/medium-wide framing always keeps both whole bodies visible; no extreme clinch close-ups or slow motion. Consistent layout, realistic weight, balance and timing; natural hands, clean anatomy, no extra limbs. Audio: boots scuff, dull clothing impacts, grunts, tools, lamp creaks, metal clang and chains; end nearly silent except breathing and lamp."
+    },
+    {
+      "slug": "charaspower-transparent-ocean-wall-street",
+      "category": "motion",
+      "titleEn": "Transparent Ocean Wall: A Manta Ray on Main Street",
+      "titleZh": "透明海水墙：蝠鲼游过干燥街道",
+      "summaryEn": "A transparent wall of seawater turns a street corner, carrying fish and a manta ray past traffic while the city stays dry. A 20-second phone perspective uses shaky framing, imperfect focus and startled commentary to sell an impossible sight.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 20,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-transparent-ocean-wall-street",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-transparent-ocean-wall-street",
+      "adaptedPrompt": "Create 20 seconds of photorealistic fictional amateur phone footage in bright daylight on a busy commercial street several blocks from the ocean. Shaky handheld framing, poor digital zoom, autofocus hunting and blown highlights; traffic noise and spontaneous English commentary. No cinematic stabilization.\n0-4s: The filmer notices people pointing down the avenue. He says: \"What is that coming down the street?\"\n4-8s: A perfectly vertical wall of crystal-clear ocean water turns a corner between buildings and moves slowly toward the camera.\n8-13s: It passes through traffic without crashing. Fish, rays and bubbles swim visibly inside it. Cars and buildings remain dry outside the moving water wall. The filmer exclaims: \"There are FISH in it!\"\n13-17s: The transparent wall passes directly beside the phone. A {{marine_animal}} glides inches behind its clear surface.\n17-20s: The wall moves away, revealing a completely dry street. The filmer turns the camera to himself for half a second: \"Nobody is gonna believe this.\" Hard cut.\nImpossible but visually coherent water behavior, clearly transparent surface and believable handheld reactions. Preserve the dry surroundings, continuous street layout and marine life within the wall. No destruction, injuries, captions or logos."
+    },
+    {
+      "slug": "elcine-perfume-dreamscape",
+      "category": "product",
+      "titleEn": "Fragrance mist · A floating couture garden",
+      "titleZh": "香水雾化 · 漂浮花园广告",
+      "summaryEn": "el.cine’s Veo 3 perfume concept pairs a bottle macro shot with silk, petals and a floating garden. Editable Seedance adaptation.",
+      "author": "@ehuanglu",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 8,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": false,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/elcine-perfume-dreamscape",
+      "zhUrl": "https://generatingvideos.com/zh/templates/elcine-perfume-dreamscape",
+      "adaptedPrompt": "Cinematic luxury fragrance concept film. Hero product: {{product}}, resting on a polished marble pedestal in an empty misty hall. Begin with an intimate macro shot of glass and dew-like droplets. The bottle shimmers and releases a slow-motion perfume spritz. From the luminous mist, silk flows into floating couture dresses; petals bloom and spiral upward. The walls dissolve into open sky, revealing an endless garden above the clouds. A chandelier of stars assembles overhead while a luminous human figure dances through petals. Fragrance-like light waves ripple across the scene, with detailed glass refractions and marble reflections. Slowly dolly back while orbiting the bottle, then crane upward in one graceful reveal of the full dreamscape. Morning softness becomes a golden glow and then moonlit sparkle. Fluid, elegant motion throughout; combine slow-motion mist with the garden assembling around the product. End with the bottle clearly framed in the foreground and the floating dreamscape softly glowing behind. No added text or watermarks."
+    },
+    {
+      "slug": "charaspower-giant-cat-sumo-phone-comedy",
+      "category": "character",
+      "titleEn": "Giant Cat Wins Sumo: A Shaky Phone Comedy",
+      "titleZh": "巨猫相扑夺冠：路人手机爆笑记录",
+      "summaryEn": "A dead-serious giant fluffy cat wins a playful sumo exhibition with a sidestep, then calmly licks its paw as spectators erupt. Explore phone-video realism, readable action and deadpan comedy.",
+      "author": "@charaspowerai",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 20,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/charaspower-giant-cat-sumo-phone-comedy",
+      "zhUrl": "https://generatingvideos.com/zh/templates/charaspower-giant-cat-sumo-phone-comedy",
+      "adaptedPrompt": "Create a 20-second ultra-realistic amateur smartphone video of a playful novelty sumo exhibition, 16:9. Raw handheld framing, shaky bad digital zoom, autofocus hunting and modest compression artifacts. Cheap overhead lighting, a circular dohyo, folding chairs and excited spectators filming on phones; no cinematic stabilization.\nThe star is one enormous round fluffy {{cat_color}} cat with realistic fur, a completely serious expression and a tiny mawashi-style belt. Its opponent is a consenting adult sumo wrestler, playful and careful. Keep both contestants and the ring boundaries clearly visible. Referee and crowd stay secondary.\n0-4s: Push through the close crowd to reveal the absurd face-off. The English-speaking filmer gasps, \"No shot... is that cat doing sumo?!\"\n4-8s: Bad shaky zoom onto the cat's dead-serious face. It performs one tiny sumo stomp and a short paw shuffle. Laughter rises. The filmer says, \"BRO IS LOCKED IN!\"\n8-13s: The referee starts the exhibition. The wrestler approaches cautiously. The cat confidently side-steps, turns and gives one soft fluffy body-bump. Use clear lateral movement and a readable unbroken action beat.\n13-17s: The adult wrestler stumbles harmlessly backward and steps outside the ring, astonished. The crowd bursts into laughter and cheers. The filmer shouts, \"NO WAY! THE CAT JUST WON!\"\n17-20s: The cat sits expressionlessly in the ring and slowly licks a paw. The filmer adds, \"He does this for a living.\" Hard cut.\nNatural indoor echo, crowd reactions and phone-microphone sound. Realistic anatomy and fur, strong meme timing, no aggression or injury, no blood or gore, no captions, text, logos or watermark."
+    },
+    {
+      "slug": "ludovic-warrior-queen-sand-colossus",
+      "category": "cinematic",
+      "titleEn": "Warrior Queen: A Sunlit Spear Against the Sand Colossus",
+      "titleZh": "战士女王：向沙之巨像投出日光长矛",
+      "summaryEn": "A warrior queen runs through a vast sandstorm and fleeting ancient-warrior faces, crests a dune and throws her spear toward a distant sand colossus. The shot cuts to black before impact. Practice large-scale sand effects, consistent screen geography and a suspenseful ending.",
+      "author": "@ludoviccreator",
+      "settings": {
+        "model": "seedance-2.5",
+        "duration": 30,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "mode": "text",
+        "nativeAudio": true,
+        "draft": false
+      },
+      "url": "https://generatingvideos.com/en/templates/ludovic-warrior-queen-sand-colossus",
+      "zhUrl": "https://generatingvideos.com/zh/templates/ludovic-warrior-queen-sand-colossus",
+      "adaptedPrompt": "30-second photoreal epic mythological boss fight, 16:9, large-scale sand VFX. Sunset desert battlefield: golden dunes, broken ancient statues, abandoned shields and spears, golden dust. No dialogue or screen text.\nLock geography: the mountain-sized sand colossus stays centered far ahead, setting sun directly behind it. The queen starts foreground and runs straight toward it, away from camera. Camera stays behind or beside her, always facing the colossus and sun.\nQueen: woman in her 30s, long braided dark hair, engraved bronze armor, bronze crown-shaped helmet, long {{cape_color}} cape, long spear with sunlit golden tip. Colossus: flowing sand body, embedded carved stone armor, pulsing gold symbols on chest and arms, two glowing gold eyes.\n0-2s: Wide from behind queen, standing spear in hand, cape moving. Far ahead the centered colossus rises from dunes, sand pouring off its shoulders, sun behind it.\n2-8s: It raises one arm. A huge sandstorm spiral surrounds the entire battlefield, slowly turning around queen and colossus.\n8-16s: Track from behind and slightly beside queen as she runs straight ahead. Her cape tears and whips, sand blasts past, spear brightens. Pass buried statues and airborne shields.\n16-22s: Track alongside through storm. Nearby sand briefly forms huge ghostly ancient-warrior faces, mouths opening before dissolving. She keeps running toward the colossus.\n22-27s: On a dune crest she plants her feet. Storm briefly parts; sun aligns behind the colossus's head as a golden halo. She draws back her blazing spear.\n27-30s: Slow motion only for the throw. Spear flies straight toward colossus and sun, trailing gold. Cut to black just before impact.\nKeep queen, colossus, sunset, readable distances and directions consistent; no random angles or camera shake. Audio: howling wind, deep rise rumble, roaring sand, snapping cape, sandy footsteps, faint ghost whispers, building epic drums and choir; final spear whoosh then silence on black."
+    }
+  ]
+}
